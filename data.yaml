@@ -1,0 +1,8 @@
+# Dataset root is resolved by prepare_dataset.py at runtime.
+train: images/train
+val: images/val
+# images/test is unannotated and is intended for prediction only.
+names:
+  0: car
+  1: bicycle
+  2: person

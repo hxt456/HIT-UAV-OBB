@@ -1,0 +1,44 @@
+{
+  "verified_data_files": 4663,
+  "splits": {
+    "train": {
+      "images": 1062,
+      "labels": 1062,
+      "instances": {
+        "0": 3781,
+        "1": 737,
+        "2": 266
+      }
+    },
+    "val": {
+      "images": 41,
+      "labels": 41,
+      "instances": {
+        "0": 177,
+        "1": 33
+      }
+    },
+    "test": {
+      "images": 251,
+      "labels": 0,
+      "instances": {}
+    }
+  },
+  "exact_image_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "source_mapping_rows": 1354,
+  "images_decoded": true,
+  "integrity_and_format_passed": true,
+  "geometry_warnings": [
+    {
+      "file": "labels/train/413.txt",
+      "line": 6,
+      "class_id": 2,
+      "issue": "zero-area quadrilateral"
+    }
+  ],
+  "status": "passed_with_geometry_warning"
+}

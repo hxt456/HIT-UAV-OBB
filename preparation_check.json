@@ -1,0 +1,18 @@
+{
+  "standard_ultralytics_label_mapping": "passed",
+  "prepared_train": {
+    "images": 1062,
+    "instances": 4783
+  },
+  "prepared_val": {
+    "images": 41,
+    "instances": 210
+  },
+  "filtered_zero_area_annotations": [
+    {
+      "file": "labels/train/413.txt",
+      "line": 6
+    }
+  ],
+  "new_training_started": false
+}
